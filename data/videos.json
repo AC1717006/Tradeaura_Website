@@ -2,7 +2,7 @@
   "channelId": "UCGvvp1dn6jiXIBXpLs6WMGA",
   "channelTitle": "Aura Automation",
   "source": "api",
-  "fetchedAt": "2026-11-29T09:09:05.655Z",
+  "fetchedAt": "2026-11-30T10:20:03.543Z",
   "playlists": [
     {
       "id": "PLJ99Uf4p0PzQ",
@@ -18,6 +18,44 @@
     }
   ],
   "videos": [
+    {
+      "id": "nupsX1M0_xE",
+      "slug": "weather-app-ko-mausam-kaun-batata-hai-api-20-sec",
+      "kind": "short",
+      "title": "Weather App Ko Mausam Kaun Batata Hai? 🌦️ API 20 Sec #shorts",
+      "description": "Weather app khud mausam nahi naapta! 🌦️\n✅ Wo server se poochhta hai — isi ko kehte hain API\n✅ URL bhejo, jawab JSON mein · 200 = theek, 404 = galat address\n▶️ Asli demo ke saath poora tutorial: https://youtu.be/VKMqi3Ywsuk\n👉 Free API list: comment \"API\"\n🔔 Subscribe · 🌐 https://www.auraautomation.site · 📸 https://www.instagram.com/auraautomation.in\n#shorts #api #coding #hindi #auraautomation",
+      "publishedAt": "2026-11-29T13:45:11Z",
+      "durationSec": 26,
+      "thumbs": {
+        "mq": "https://i.ytimg.com/vi/nupsX1M0_xE/mqdefault.jpg",
+        "hq": "https://i.ytimg.com/vi/nupsX1M0_xE/hqdefault.jpg",
+        "max": "https://i.ytimg.com/vi/nupsX1M0_xE/maxresdefault.jpg",
+        "vertical": "https://i.ytimg.com/vi/nupsX1M0_xE/oar2.jpg"
+      },
+      "playlists": [
+        "PLTGxIVVo8v_c"
+      ],
+      "removed": false
+    },
+    {
+      "id": "VKMqi3Ywsuk",
+      "slug": "api-kya-hai-asli-example-ke-saath-hindi",
+      "kind": "video",
+      "title": "API Kya Hai? Asli Example Ke Saath (Hindi) 🔌",
+      "description": "Weather app ko mausam kaun batata hai? 🌦️ Is video mein API bilkul zero se — counter wala example, GET/POST, status codes — aur laptop par ASLI demo: ek line ke code se Jaipur ka asli temperature, aur apni khud ki API key wali API!\n\nKya seekhoge:\n✅ API kya hai — counter example, aur Webhook se farak\n✅ API ke 4 hisse: URL, method, parameters, jawab\n✅ Status codes: 200, 401, 404, 500\n✅ Asli demo: free weather API se Jaipur ka temperature + 7 din\n✅ Apni API banao (Flask) + API key se suraksha\n✅ Headers, curl, rate limit, documentation\n\n⏱️ Chapters\n00:00 Jaipur ka asli mausam, ek line ke code se\n00:19 API kya hai? Counter, menu aur endpoints\n01:22 API call ke 4 hisse: URL, method, parameters, jawab\n02:30 Demo 1: browser, Python, mausam page, 404\n03:27 Demo 2: apni Chai Point API, POST + API key (401 / 200)\n04:39 Ab aap karo: 4 step\n05:04 Outro: Webhook wali video\n\nℹ️ Demo app \"Chai Point\" ka naam aur data sample hai. Weather data: Open-Meteo (free API).\n\n💬 Aap kis cheez ki API se app banaoge? Comment karo!\n👉 Free API list + code chahiye? Comment karo \"API\"\n\n📌 Is video mein:\nHinglish: api kya hai, api kaise kaam karti hai, api tutorial hindi, rest api hindi, api key kya hai\nHindi: एपीआई क्या है\nEnglish: What is an API — explained for beginners in Hindi with a real demo\n\n🔔 Aise aur videos ke liye Subscribe karo: Automation, Vibe Coding aur Error Fix — simple Hinglish mein.\n📅 Free 30-Min Consultation: https://www.auraautomation.site/pages/contact.html\n🌐 Website: https://www.auraautomation.site\n📸 Instagram: https://www.instagram.com/auraautomation.in\n💬 WhatsApp: +91 95874 02524\n\n#api #restapi #coding #programming #hindi #auraautomation",
+      "publishedAt": "2026-11-29T13:30:30Z",
+      "durationSec": 322,
+      "thumbs": {
+        "mq": "https://i.ytimg.com/vi/VKMqi3Ywsuk/mqdefault.jpg",
+        "hq": "https://i.ytimg.com/vi/VKMqi3Ywsuk/hqdefault.jpg",
+        "max": "https://i.ytimg.com/vi/VKMqi3Ywsuk/maxresdefault.jpg",
+        "vertical": null
+      },
+      "playlists": [
+        "PLTGxIVVo8v_c"
+      ],
+      "removed": false
+    },
     {
       "id": "MHCKI9tk4ik",
       "slug": "ek-comma-bhool-gaye-app-band-json-30-sec",
