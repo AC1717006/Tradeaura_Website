@@ -2,7 +2,7 @@
   "channelId": "UCGvvp1dn6jiXIBXpLs6WMGA",
   "channelTitle": "Aura Automation",
   "source": "api",
-  "fetchedAt": "2026-12-02T23:08:34.928Z",
+  "fetchedAt": "2026-12-04T02:22:38.628Z",
   "playlists": [
     {
       "id": "PLJ99Uf4p0PzQ",
@@ -18,6 +18,44 @@
     }
   ],
   "videos": [
+    {
+      "id": "daQpkA1ZPeQ",
+      "slug": "ghadi-ne-9-bajaye-report-khud-ban-gayi-cron-30-sec",
+      "kind": "short",
+      "title": "Ghadi Ne 9 Bajaye… Report Khud Ban Gayi! ⏰ Cron 30 Sec #shorts",
+      "description": "Ghadi ne 9 bajaye… aur report khud ban gayi! ⏰\n✅ Cron = program wali alarm ghadi\n✅ 5 khaane: minute · ghanta · tareekh · mahina · din\n✅ 0 9 * * * = roz subah 9 baje\n✅ Windows me yahi kaam Task Scheduler karta hai\n▶️ Asli demo ke saath poora tutorial: https://youtu.be/Pheb6vmlPQE\n👉 Ready time patterns: comment \"CRON\"\n🔔 Subscribe · 🌐 https://www.auraautomation.site · 📸 https://www.instagram.com/auraautomation.in\n#shorts #cron #automation #coding #hindi #auraautomation",
+      "publishedAt": "2026-12-03T15:12:35Z",
+      "durationSec": 29,
+      "thumbs": {
+        "mq": "https://i.ytimg.com/vi/daQpkA1ZPeQ/mqdefault.jpg",
+        "hq": "https://i.ytimg.com/vi/daQpkA1ZPeQ/hqdefault.jpg",
+        "max": "https://i.ytimg.com/vi/daQpkA1ZPeQ/maxresdefault.jpg",
+        "vertical": "https://i.ytimg.com/vi/daQpkA1ZPeQ/oar2.jpg"
+      },
+      "playlists": [
+        "PLTGxIVVo8v_c"
+      ],
+      "removed": false
+    },
+    {
+      "id": "Pheb6vmlPQE",
+      "slug": "cron-job-kya-hai-kaam-apne-aap-roz-chale-hindi",
+      "kind": "video",
+      "title": "Cron Job Kya Hai? Kaam Apne Aap Roz Chale (Hindi) ⏰",
+      "description": "Ghadi ne 9 bajaye… aur report khud ban gayi! ⏰ Is video mein Cron job bilkul zero se — 5 khaanon wala time, Windows Task Scheduler, aur laptop par ASLI demo: roz ki sales report apne aap.\n\nKya seekhoge:\n✅ Cron kya hai — program wali alarm ghadi\n✅ Cron ke 5 khaane: minute, ghanta, tareekh, mahina, din\n✅ 0 9 * * * aur */5 * * * * ka matlab\n✅ Asli demo: Windows Task Scheduler se har minute report\n✅ Log, error alert, ek kaam do baar na chale\n✅ Linux crontab + 3 common galtiyan\n\n⏱️ Chapters\n00:00 Report khud ban gayi: cron job ka asli result\n00:14 Problem: roz ka kaam, roz ki bhool\n00:43 Cron kya hai? 5 khaane, 0 9 * * *\n02:03 Asli demo: report.py + Windows Task Scheduler (har 1 minute)\n03:02 Log, ERROR line, alert aur task hatana\n03:46 3 common galtiyan + Linux crontab\n04:22 Ab aap karo: 4 step\n04:51 Outro: Webhook aur API wali videos\n\nℹ️ Demo app \"Chai Point\" ka naam aur data sample hai.\n\n💬 Aap kaunsa roz ka kaam machine ko doge? Comment karo!\n👉 Cron ke 10 ready time patterns chahiye? Comment karo \"CRON\"\n\n📌 Is video mein:\nHinglish: cron job kya hai, cron job kaise banaye, task scheduler windows hindi, crontab tutorial hindi, automation hindi\nHindi: क्रॉन जॉब क्या है\nEnglish: What is a cron job — explained for beginners in Hindi with a real Task Scheduler demo\n\n🔔 Aise aur videos ke liye Subscribe karo: Automation, Vibe Coding aur Error Fix — simple Hinglish mein.\n📅 Free 30-Min Consultation: https://www.auraautomation.site/pages/contact.html\n🌐 Website: https://www.auraautomation.site\n📸 Instagram: https://www.instagram.com/auraautomation.in\n💬 WhatsApp: +91 95874 02524\n\n#cron #automation #taskscheduler #coding #hindi #auraautomation",
+      "publishedAt": "2026-12-03T14:52:01Z",
+      "durationSec": 308,
+      "thumbs": {
+        "mq": "https://i.ytimg.com/vi/Pheb6vmlPQE/mqdefault.jpg",
+        "hq": "https://i.ytimg.com/vi/Pheb6vmlPQE/hqdefault.jpg",
+        "max": "https://i.ytimg.com/vi/Pheb6vmlPQE/maxresdefault.jpg",
+        "vertical": null
+      },
+      "playlists": [
+        "PLTGxIVVo8v_c"
+      ],
+      "removed": false
+    },
     {
       "id": "nupsX1M0_xE",
       "slug": "weather-app-ko-mausam-kaun-batata-hai-api-20-sec",
