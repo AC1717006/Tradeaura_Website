@@ -2,7 +2,7 @@
   "channelId": "UCGvvp1dn6jiXIBXpLs6WMGA",
   "channelTitle": "Aura Automation",
   "source": "api",
-  "fetchedAt": "2026-12-06T09:15:18.514Z",
+  "fetchedAt": "2026-12-07T10:18:57.052Z",
   "playlists": [
     {
       "id": "PLJ99Uf4p0PzQ",
@@ -18,6 +18,44 @@
     }
   ],
   "videos": [
+    {
+      "id": "xpnP-7D8Nyg",
+      "slug": "code-sahi-phir-bhi-laal-error-cors-fix-30-sec",
+      "kind": "short",
+      "title": "Code Sahi… Phir Bhi LAAL Error? 😱 CORS Fix 30 Sec #shorts",
+      "description": "Code sahi, API chal rahi… phir bhi \"Blocked by CORS\"? 😱\n✅ API theek hai — rokne wala browser hai\n✅ Alag website ka data tabhi milta hai jab server ijaazat de\n✅ Extension ya no-cors jugaad ❌ — fix server par hota hai\n✅ Server par 1 line: apni website allow karo\n▶️ Asli demo ke saath poora tutorial: https://youtu.be/c1ttdjt60uE\n👉 Ready code: comment \"CORS\"\n🔔 Subscribe · 🌐 https://www.auraautomation.site · 📸 https://www.instagram.com/auraautomation.in\n#shorts #cors #webdevelopment #coding #hindi #auraautomation",
+      "publishedAt": "2026-12-06T15:22:58Z",
+      "durationSec": 31,
+      "thumbs": {
+        "mq": "https://i.ytimg.com/vi/xpnP-7D8Nyg/mqdefault.jpg",
+        "hq": "https://i.ytimg.com/vi/xpnP-7D8Nyg/hqdefault.jpg",
+        "max": "https://i.ytimg.com/vi/xpnP-7D8Nyg/maxresdefault.jpg",
+        "vertical": "https://i.ytimg.com/vi/xpnP-7D8Nyg/oar2.jpg"
+      },
+      "playlists": [
+        "PLTGxIVVo8v_c"
+      ],
+      "removed": false
+    },
+    {
+      "id": "c1ttdjt60uE",
+      "slug": "cors-error-kya-hai-2-min-mein-fix-hindi",
+      "kind": "video",
+      "title": "CORS Error Kya Hai? 2 Min Mein Fix (Hindi) 🚫",
+      "description": "Code sahi, API chal rahi… phir bhi browser mein laal error: \"blocked by CORS policy\"? 😩 Is video mein CORS bilkul zero se — error aata kyun hai, aur server par ek line badal ke ise kaise theek karte hain. Asli browser demo ke saath, bina jugaad.\n\nKya seekhoge:\n✅ CORS aur same origin policy kya hai\n✅ Origin = protocol + address + port\n✅ Extension aur mode 'no-cors' wala jugaad kyun galat hai\n✅ Postman/curl mein kyun chal jaata hai\n✅ Asli fix: Flask (flask-cors) aur Express (cors) mein 1 line\n✅ origin \"*\" kab chalega, kab nahi + development proxy\n\n⏱️ Chapters\n00:00 Code sahi, phir bhi laal CORS error\n00:20 CORS kya hai? Same-origin policy aur origin\n01:21 CORS kaise kaam karta hai: header + preflight\n02:26 Galat jugaad: extension, no-cors, Postman\n03:16 Asli fix: server par 1 line (flask-cors)\n04:18 Development ka shortcut: proxy\n04:33 Ab aap karo: 4 step\n04:48 Outro: API wali video\n\nℹ️ Demo app \"Chai Point\" ka naam aur data sample hai.\n\n💬 Aapko CORS error kab mila tha? Comment karo!\n👉 Ready fix code chahiye? Comment karo \"CORS\"\n\n📌 Is video mein:\nHinglish: cors error kya hai, cors error fix, blocked by cors policy fix, flask cors, express cors, web development hindi\nHindi: कॉर्स एरर क्या है\nEnglish: What is a CORS error and how to fix it — explained for beginners in Hindi with a real browser demo\n\n🔔 Aise aur videos ke liye Subscribe karo: Automation, Vibe Coding aur Error Fix — simple Hinglish mein.\n📅 Free 30-Min Consultation: https://www.auraautomation.site/pages/contact.html\n🌐 Website: https://www.auraautomation.site\n📸 Instagram: https://www.instagram.com/auraautomation.in\n💬 WhatsApp: +91 95874 02524\n\n#cors #webdevelopment #javascript #coding #hindi #auraautomation",
+      "publishedAt": "2026-12-06T15:07:19Z",
+      "durationSec": 307,
+      "thumbs": {
+        "mq": "https://i.ytimg.com/vi/c1ttdjt60uE/mqdefault.jpg",
+        "hq": "https://i.ytimg.com/vi/c1ttdjt60uE/hqdefault.jpg",
+        "max": "https://i.ytimg.com/vi/c1ttdjt60uE/maxresdefault.jpg",
+        "vertical": null
+      },
+      "playlists": [
+        "PLTGxIVVo8v_c"
+      ],
+      "removed": false
+    },
     {
       "id": "daQpkA1ZPeQ",
       "slug": "ghadi-ne-9-bajaye-report-khud-ban-gayi-cron-30-sec",
@@ -989,7 +1027,7 @@
       "playlists": [
         "PLJ99Uf4p0PzQ"
       ],
-      "removed": false
+      "removed": true
     },
     {
       "id": "lnDjxi9-IIw",
