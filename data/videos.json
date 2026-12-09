@@ -2,7 +2,7 @@
   "channelId": "UCGvvp1dn6jiXIBXpLs6WMGA",
   "channelTitle": "Aura Automation",
   "source": "api",
-  "fetchedAt": "2026-12-08T12:11:01.781Z",
+  "fetchedAt": "2026-12-09T13:20:28.395Z",
   "playlists": [
     {
       "id": "PLJ99Uf4p0PzQ",
@@ -18,6 +18,44 @@
     }
   ],
   "videos": [
+    {
+      "id": "j68lXtw6nKM",
+      "slug": "pehli-baar-2-sec-doosri-baar-zero-cache-30-sec",
+      "kind": "short",
+      "title": "Pehli Baar 2 Sec… Doosri Baar ZERO! ⚡ Cache 30 Sec #shorts",
+      "description": "Pehli baar 2 second… doosri baar zero! ⚡ Code wahi, server wahi.\n✅ Cache = jo baar baar chahiye, use paas rakh lo\n✅ Expiry (TTL) rakho, taaki purana data na dikhe\n✅ Balance ya cart jaisa personal data kabhi cache nahi\n▶️ Asli demo ke saath poora tutorial: https://youtu.be/Nq3hyRX3uZg\n👉 Ready code: comment \"CACHE\"\n🔔 Subscribe · 🌐 https://www.auraautomation.site · 📸 https://www.instagram.com/auraautomation.in\n#shorts #cache #webdevelopment #coding #hindi #auraautomation",
+      "publishedAt": "2026-12-08T13:45:04Z",
+      "durationSec": 27,
+      "thumbs": {
+        "mq": "https://i.ytimg.com/vi/j68lXtw6nKM/mqdefault.jpg",
+        "hq": "https://i.ytimg.com/vi/j68lXtw6nKM/hqdefault.jpg",
+        "max": "https://i.ytimg.com/vi/j68lXtw6nKM/maxresdefault.jpg",
+        "vertical": "https://i.ytimg.com/vi/j68lXtw6nKM/oar2.jpg"
+      },
+      "playlists": [
+        "PLTGxIVVo8v_c"
+      ],
+      "removed": false
+    },
+    {
+      "id": "Nq3hyRX3uZg",
+      "slug": "cache-kya-hai-website-10x-fast-kaise-hoti-hai-hindi",
+      "kind": "video",
+      "title": "Cache Kya Hai? Website 10x Fast Kaise Hoti Hai (Hindi) ⚡",
+      "description": "Pehli baar page khula 2 second mein… doosri baar palak jhapakne se bhi tez! ⚡ Code wahi, server wahi — farak sirf cache ka hai. Is video mein cache bilkul zero se, asli timing demo ke saath.\n\nKya seekhoge:\n✅ Cache kya hai — chaiwale ke doodh wala example\n✅ Cache kahan kahan hota hai: browser, server, CDN\n✅ TTL (expiry) aur invalidation\n✅ Asli demo: 2 second se lagbhag zero (asli naapa hua time)\n✅ Flask-Caching se 1 line ka cache\n✅ Kya kabhi cache NAHI karna (balance, cart, personal page)\n✅ Hit rate kya hai + kab cache lagayein\n\n⏱️ Chapters\n00:00 2 second → 0.004 second: cache ka asli result\n00:23 Cache kya hai? Chai ki tapri wala example + TTL\n01:07 Cache kahan kahan: browser, CDN, server, phone apps\n02:18 Asli demo: bina cache vs dictionary cache (×462)\n02:48 TTL, invalidation, Flask-Caching aur server restart\n03:24 Kya cache NAHI karna + Cache-Control header\n04:12 Kab lagayein? 3 sawaal + hit rate 80%+\n04:35 Ab aap karo: 4 step\n04:54 Outro: CORS wali video\n\nℹ️ Demo app \"Chai Point\" ka naam aur data sample hai.\n\n💬 Aapki website ka kaunsa page sabse slow hai? Comment karo!\n👉 Ready cache code chahiye? Comment karo \"CACHE\"\n\n📌 Is video mein:\nHinglish: cache kya hai, website fast kaise kare, caching kya hai, flask caching, ttl kya hai, web development hindi\nHindi: कैश क्या है\nEnglish: What is caching and how it makes websites faster — explained for beginners in Hindi with a real demo\n\n🔔 Aise aur videos ke liye Subscribe karo: Automation, Vibe Coding aur Error Fix — simple Hinglish mein.\n📅 Free 30-Min Consultation: https://www.auraautomation.site/pages/contact.html\n🌐 Website: https://www.auraautomation.site\n📸 Instagram: https://www.instagram.com/auraautomation.in\n💬 WhatsApp: +91 95874 02524\n\n#cache #webdevelopment #performance #coding #hindi #auraautomation",
+      "publishedAt": "2026-12-08T13:30:28Z",
+      "durationSec": 310,
+      "thumbs": {
+        "mq": "https://i.ytimg.com/vi/Nq3hyRX3uZg/mqdefault.jpg",
+        "hq": "https://i.ytimg.com/vi/Nq3hyRX3uZg/hqdefault.jpg",
+        "max": "https://i.ytimg.com/vi/Nq3hyRX3uZg/maxresdefault.jpg",
+        "vertical": null
+      },
+      "playlists": [
+        "PLTGxIVVo8v_c"
+      ],
+      "removed": false
+    },
     {
       "id": "xpnP-7D8Nyg",
       "slug": "code-sahi-phir-bhi-laal-error-cors-fix-30-sec",
