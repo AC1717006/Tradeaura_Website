@@ -2,7 +2,7 @@
   "channelId": "UCGvvp1dn6jiXIBXpLs6WMGA",
   "channelTitle": "Aura Automation",
   "source": "api",
-  "fetchedAt": "2026-12-09T13:20:28.395Z",
+  "fetchedAt": "2026-12-10T15:46:04.761Z",
   "playlists": [
     {
       "id": "PLJ99Uf4p0PzQ",
@@ -18,6 +18,44 @@
     }
   ],
   "videos": [
+    {
+      "id": "S3SyBc-TIp8",
+      "slug": "server-start-hi-nahi-ho-raha-port-error-fix-30-sec",
+      "kind": "short",
+      "title": "Server Start Hi Nahi Ho Raha! 😤 Port Error Fix 30 Sec #shorts",
+      "description": "Server start hi nahi ho raha? \"Address already in use\"! 😤\n✅ Us port par pehle se koi program baitha hai — aksar aapka hi purana server\n✅ netstat se PID → tasklist se naam → apna ho to taskkill\n✅ Bina laptop restart kiye server phir chalu\n▶️ Asli demo ke saath poora tutorial: https://youtu.be/DvxGuZnps1E\n👉 Cheat sheet: comment \"PORT\"\n🔔 Subscribe · 🌐 https://www.auraautomation.site · 📸 https://www.instagram.com/auraautomation.in\n#shorts #port #errorfix #coding #hindi #auraautomation",
+      "publishedAt": "2026-12-10T13:45:07Z",
+      "durationSec": 27,
+      "thumbs": {
+        "mq": "https://i.ytimg.com/vi/S3SyBc-TIp8/mqdefault.jpg",
+        "hq": "https://i.ytimg.com/vi/S3SyBc-TIp8/hqdefault.jpg",
+        "max": "https://i.ytimg.com/vi/S3SyBc-TIp8/maxresdefault.jpg",
+        "vertical": "https://i.ytimg.com/vi/S3SyBc-TIp8/oar2.jpg"
+      },
+      "playlists": [
+        "PLTGxIVVo8v_c"
+      ],
+      "removed": false
+    },
+    {
+      "id": "DvxGuZnps1E",
+      "slug": "port-already-in-use-error-fix-hindi-3-command-mein",
+      "kind": "video",
+      "title": "\"Port Already In Use\" Error Fix (Hindi) | 3 Command Mein 🔌",
+      "description": "Server start kiya… aur \"Address already in use\" 😩 Kal tak chal raha tha, aaj start hi nahi ho raha? Is video mein port bilkul zero se, aur Windows par sirf 3 command mein fix — bina laptop restart kiye. Sab asli terminal par.\n\nKya seekhoge:\n✅ Port kya hai — building ke flat number wala example\n✅ \"Address already in use\" / EADDRINUSE / WinError 10048 kyun aata hai\n✅ Asli fix: netstat → tasklist → taskkill\n✅ Kab program band NAHI karna (system process)\n✅ Doosra raasta: port badlo (Flask, Node)\n✅ Mac/Linux: lsof + kill\n✅ Ye error baar baar na aaye — 3 aadat\n\n⏱️ Chapters\n00:00 Port already in use: asli laal error\n00:21 Port kya hai? Building aur flat number\n01:14 Ye error aata kyun hai? 3 wajah + vibe coding\n02:01 Asli fix: Python WinError 10048 + 3 command (netstat, tasklist, taskkill)\n03:27 Node mein same fix + Mac/Linux (lsof, kill)\n03:42 Doosra raasta: port badlo + .env file\n04:08 3 aadat taaki dobara na ho + Docker\n04:39 Ab aap karo: 4 step\n04:56 Outro: CORS wali video\n\nℹ️ Demo app \"Chai Point\" ka naam aur data sample hai.\n\n💬 Aapko ye error kis port par aaya tha? Comment karo!\n👉 Windows, Mac, Linux ki cheat sheet chahiye? Comment karo \"PORT\"\n\n📌 Is video mein:\nHinglish: port already in use fix, address already in use error, eaddrinuse fix, netstat taskkill, port kya hai, error fix hindi\nHindi: पोर्ट एरर कैसे ठीक करें\nEnglish: How to fix \"port already in use\" / EADDRINUSE error on Windows — explained in Hindi with a real terminal demo\n\n🔔 Aise aur videos ke liye Subscribe karo: Automation, Vibe Coding aur Error Fix — simple Hinglish mein.\n📅 Free 30-Min Consultation: https://www.auraautomation.site/pages/contact.html\n🌐 Website: https://www.auraautomation.site\n📸 Instagram: https://www.instagram.com/auraautomation.in\n💬 WhatsApp: +91 95874 02524\n\n#port #errorfix #coding #windows #hindi #auraautomation",
+      "publishedAt": "2026-12-10T13:30:15Z",
+      "durationSec": 314,
+      "thumbs": {
+        "mq": "https://i.ytimg.com/vi/DvxGuZnps1E/mqdefault.jpg",
+        "hq": "https://i.ytimg.com/vi/DvxGuZnps1E/hqdefault.jpg",
+        "max": "https://i.ytimg.com/vi/DvxGuZnps1E/maxresdefault.jpg",
+        "vertical": null
+      },
+      "playlists": [
+        "PLTGxIVVo8v_c"
+      ],
+      "removed": false
+    },
     {
       "id": "j68lXtw6nKM",
       "slug": "pehli-baar-2-sec-doosri-baar-zero-cache-30-sec",
