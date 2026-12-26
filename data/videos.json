@@ -2,8 +2,12 @@
   "channelId": "UCGvvp1dn6jiXIBXpLs6WMGA",
   "channelTitle": "Aura Automation",
   "source": "api",
-  "fetchedAt": "2026-12-25T07:56:12.862Z",
+  "fetchedAt": "2026-12-26T07:39:02.163Z",
   "playlists": [
+    {
+      "id": "PLXSf6Eud8X4Q",
+      "title": "Chai Point: Zero Se (Clay Kahani)"
+    },
     {
       "id": "PLJ99Uf4p0PzQ",
       "title": "Error Kaise Resolve Kare? Website & Coding Errors Fix (Hindi)"
