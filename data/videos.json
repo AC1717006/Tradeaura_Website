@@ -2,7 +2,7 @@
   "channelId": "UCGvvp1dn6jiXIBXpLs6WMGA",
   "channelTitle": "Aura Automation",
   "source": "api",
-  "fetchedAt": "2026-12-26T07:39:02.163Z",
+  "fetchedAt": "2026-12-27T07:37:32.374Z",
   "playlists": [
     {
       "id": "PLXSf6Eud8X4Q",
@@ -22,6 +22,25 @@
     }
   ],
   "videos": [
+    {
+      "id": "74A8NSALneU",
+      "slug": "baba-ke-14-000-ek-raat-mein-gayab-chai-point-ep-1",
+      "kind": "short",
+      "title": "Baba Ke ₹14,000 Ek Raat Mein Gayab 💔 Chai Point Ep 1 #shorts",
+      "description": "Ek raat ki baarish, ek bheegi diary, aur Baba ke chaudah hazaar rupaye gayab.\nAarav ne haar nahi maani: raat bhar panne sukhaaye aur poora udhaar phone ki sheet mein likh diya. Par aakhri naam dekh kar uske haath ruk gaye…\n\n📌 Is episode ki seekh: udhaar ka hisaab diary ke saath phone ki sheet mein bhi rakho. Sirf 3 column: Naam, Rakam, Tareekh.\n\n🎬 Chai Point: Zero Se — ek chai ki tapri se poore system tak ka safar.\n👉 Part 2 ke liye Subscribe karo.\n\nℹ️ Ye ek kalpanik kahani hai. Naam aur data sample hain.\n🌐 https://www.auraautomation.site · 📸 https://www.instagram.com/auraautomation.in\n\n#shorts #claymation #kahani #smallbusiness #hindistory #auraautomation",
+      "publishedAt": "2026-12-26T13:30:18Z",
+      "durationSec": 53,
+      "thumbs": {
+        "mq": "https://i.ytimg.com/vi/74A8NSALneU/mqdefault.jpg",
+        "hq": "https://i.ytimg.com/vi/74A8NSALneU/hqdefault.jpg",
+        "max": "https://i.ytimg.com/vi/74A8NSALneU/maxresdefault.jpg",
+        "vertical": "https://i.ytimg.com/vi/74A8NSALneU/oar2.jpg"
+      },
+      "playlists": [
+        "PLXSf6Eud8X4Q"
+      ],
+      "removed": false
+    },
     {
       "id": "S3SyBc-TIp8",
       "slug": "server-start-hi-nahi-ho-raha-port-error-fix-30-sec",
