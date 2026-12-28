@@ -2,7 +2,7 @@
   "channelId": "UCGvvp1dn6jiXIBXpLs6WMGA",
   "channelTitle": "Aura Automation",
   "source": "api",
-  "fetchedAt": "2026-12-27T07:37:32.374Z",
+  "fetchedAt": "2026-12-28T08:38:48.975Z",
   "playlists": [
     {
       "id": "PLXSf6Eud8X4Q",
@@ -22,6 +22,25 @@
     }
   ],
   "videos": [
+    {
+      "id": "VpKjODjJ9fg",
+      "slug": "sabse-bada-udhaar-usi-ka-tha-chai-point-ep-2",
+      "kind": "short",
+      "title": "Sabse Bada Udhaar Usi Ka Tha… 😨 Chai Point Ep 2 #shorts",
+      "description": "Aakhri naam tha Seth Dhanraj ka. Baba ko udhaar maangne mein sharam aati thi, to Aarav ne sabko ek pyaara sa reminder bheja. Golak bharne lagi… par raat ko Seth ka jawab aaya.\n📌 Seekh: udhaar maango mat, yaad dilao. Sheet se naam aur rakam apne aap message mein bhar jaate hain.\n🎬 Chai Point: Zero Se — ek chai ki tapri se poore system tak ka safar. Saare part playlist mein.\n👉 Agle part ke liye Subscribe karo.\nℹ️ Ye ek kalpanik kahani hai. Naam aur data sample hain.\n🌐 https://www.auraautomation.site · 📸 https://www.instagram.com/auraautomation.in\n#shorts #claymation #kahani #whatsapp #smallbusiness #auraautomation",
+      "publishedAt": "2026-12-27T13:30:37Z",
+      "durationSec": 44,
+      "thumbs": {
+        "mq": "https://i.ytimg.com/vi/VpKjODjJ9fg/mqdefault.jpg",
+        "hq": "https://i.ytimg.com/vi/VpKjODjJ9fg/hqdefault.jpg",
+        "max": "https://i.ytimg.com/vi/VpKjODjJ9fg/maxresdefault.jpg",
+        "vertical": "https://i.ytimg.com/vi/VpKjODjJ9fg/oar2.jpg"
+      },
+      "playlists": [
+        "PLXSf6Eud8X4Q"
+      ],
+      "removed": false
+    },
     {
       "id": "74A8NSALneU",
       "slug": "baba-ke-14-000-ek-raat-mein-gayab-chai-point-ep-1",
